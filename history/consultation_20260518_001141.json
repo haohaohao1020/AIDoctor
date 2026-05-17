@@ -1,0 +1,81 @@
+{
+  "session_id": "20260518_001141",
+  "start_time": "2026-05-18T00:11:41.594974",
+  "answers": {
+    "age": "25",
+    "gender": "男",
+    "past_history": "无",
+    "symptoms": "心口痛",
+    "duration": "四天",
+    "severity": "非常严重",
+    "accompanying": "无"
+  },
+  "symptoms_text": " 心口痛",
+  "prediction": {
+    "success": true,
+    "predicted_disease": "心悸",
+    "confidence": 0.10000000000000002,
+    "top_predictions": [
+      {
+        "disease": "扁桃体炎",
+        "probability": 0.10000000000000002
+      },
+      {
+        "disease": "心悸",
+        "probability": 0.10000000000000002
+      },
+      {
+        "disease": "类风湿性关节炎",
+        "probability": 0.05000000000000001
+      },
+      {
+        "disease": "肺炎",
+        "probability": 0.05000000000000001
+      },
+      {
+        "disease": "神经衰弱",
+        "probability": 0.05000000000000001
+      }
+    ],
+    "is_high_risk": false,
+    "keywords": [
+      "心口"
+    ]
+  },
+  "result": {
+    "predicted_disease": "心悸",
+    "confidence": 0.10000000000000002,
+    "top_predictions": [
+      {
+        "disease": "扁桃体炎",
+        "probability": 0.10000000000000002
+      },
+      {
+        "disease": "心悸",
+        "probability": 0.10000000000000002
+      },
+      {
+        "disease": "类风湿性关节炎",
+        "probability": 0.05000000000000001
+      },
+      {
+        "disease": "肺炎",
+        "probability": 0.05000000000000001
+      },
+      {
+        "disease": "神经衰弱",
+        "probability": 0.05000000000000001
+      }
+    ],
+    "severity": "中症",
+    "is_high_risk": false,
+    "extracted_keywords": [
+      "心口"
+    ],
+    "department": "内科",
+    "care_plan": "1.控制情绪2.监测血压",
+    "medical_advice": "胸痛严重请立即就医",
+    "emergency_alert": ""
+  },
+  "end_time": "2026-05-18T00:12:13.139389"
+}

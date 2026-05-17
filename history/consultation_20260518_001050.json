@@ -1,0 +1,81 @@
+{
+  "session_id": "20260518_001050",
+  "start_time": "2026-05-18T00:10:50.619428",
+  "answers": {
+    "age": "25",
+    "gender": "男",
+    "past_history": "无",
+    "symptoms": "无",
+    "duration": "两天",
+    "severity": "中等",
+    "accompanying": "肚子疼"
+  },
+  "symptoms_text": " 肚子疼",
+  "prediction": {
+    "success": true,
+    "predicted_disease": "心悸",
+    "confidence": 0.1917044392997054,
+    "top_predictions": [
+      {
+        "disease": "心悸",
+        "probability": 0.1917044392997054
+      },
+      {
+        "disease": "扁桃体炎",
+        "probability": 0.07990197445259929
+      },
+      {
+        "disease": "心绞痛",
+        "probability": 0.048341586329813675
+      },
+      {
+        "disease": "带状疱疹",
+        "probability": 0.048341586329813675
+      },
+      {
+        "disease": "神经衰弱",
+        "probability": 0.048341586329813675
+      }
+    ],
+    "is_high_risk": false,
+    "keywords": [
+      "肚子疼"
+    ]
+  },
+  "result": {
+    "predicted_disease": "心悸",
+    "confidence": 0.1917044392997054,
+    "top_predictions": [
+      {
+        "disease": "心悸",
+        "probability": 0.1917044392997054
+      },
+      {
+        "disease": "扁桃体炎",
+        "probability": 0.07990197445259929
+      },
+      {
+        "disease": "心绞痛",
+        "probability": 0.048341586329813675
+      },
+      {
+        "disease": "带状疱疹",
+        "probability": 0.048341586329813675
+      },
+      {
+        "disease": "神经衰弱",
+        "probability": 0.048341586329813675
+      }
+    ],
+    "severity": "中症",
+    "is_high_risk": false,
+    "extracted_keywords": [
+      "肚子疼"
+    ],
+    "department": "内科",
+    "care_plan": "1.控制情绪2.监测血压",
+    "medical_advice": "胸痛严重请立即就医",
+    "emergency_alert": ""
+  },
+  "end_time": "2026-05-18T00:11:33.315991"
+}
